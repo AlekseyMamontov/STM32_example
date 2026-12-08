@@ -2,7 +2,6 @@
 
 <img src="img/MultBridge_can_module.jpg" alt="CAN_bridge" width="400">
 
-<img width="400" alt="multi_canbridg" src="https://github.com/user-attachments/assets/068d03c7-37cb-4d90-b140-c5bd263d6bed" />
 
 
 
