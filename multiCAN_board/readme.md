@@ -4,11 +4,11 @@
 
 # MCU_1
 
-FDCAN1  PB8  rx, PB9  tx - CAN bridge 1
+FDCAN1  PB8  rx, PB9  tx -  internal can_bus
 
 FDCAN2  PB12 rx, PB13 tx - CAN bridge 1
 
-FDCAN3  PA8  rx, PA15 tx - internal can_bus
+FDCAN3  PA8  rx, PA15 tx - CAN bridge 1
 
 usb   PA11,PA12
 
