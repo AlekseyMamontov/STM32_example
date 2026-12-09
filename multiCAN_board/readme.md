@@ -2,7 +2,7 @@
 
 <img src="img/MultBridge_can_module.jpg" alt="CAN_bridge" width="400">
 
-
+<img src="img/multi_canbridg.webp" alt="CAN_bridge" width="400">
 
 
 # MCU_1
